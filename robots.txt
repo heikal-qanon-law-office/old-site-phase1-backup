@@ -1,2 +1,3 @@
 User-agent: *
-Disallow: /
+Allow: /
+Sitemap: https://heikal-qanon-law-office.github.io/sitemap.xml
